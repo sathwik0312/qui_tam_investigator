@@ -1,0 +1,21 @@
+### REGULATORY REFERENCE DATABASE FOR FORENSIC AUDIT ###
+
+[REG-001] ANTI-KICKBACK STATUTE (42 U.S.C. § 1320a-7b)
+Text: Whoever knowingly and willfully offers or pays any remuneration (including any kickback, bribe, or rebate) directly or indirectly, overtly or covertly, in cash or in kind to any person to induce such person to refer an individual for the furnishing of any item or service for which payment may be made under a Federal health care program, shall be guilty of a felony.
+Application: Remuneration includes anything of value (e.g., certification fees, gifts, cash). Inducement is found if the payment is linked to a volume of prescriptions or referrals.
+
+[REG-002] FALSE CLAIMS ACT - LIABILITY (31 U.S.C. § 3729)
+Text: Any person who (A) knowingly presents, or causes to be presented, a false or fraudulent claim for payment or approval; or (B) knowingly makes, uses, or causes to be made or used, a false record or statement material to a false or fraudulent claim is liable for civil penalties and treble damages.
+Application: Claims resulting from an Anti-Kickback Statute violation are "per se" false under the FCA.
+
+[REG-003] BILLING FOR SERVICES NOT RENDERED
+Rule: Submitting claims for services, sessions, or medications that were not actually delivered to the patient.
+Red Flag: Membership fees billed without corresponding provider interaction logs.
+
+[REG-004] UPCODING & SUBSTITUTION
+Rule: Billing for a more expensive service/item than provided. 
+Application (Healthcare): Billing for a Specialist (MD) when a Nurse Practitioner (NP) saw the patient.
+Application (Hardware): Billing for a certified 5-inch safety terminal when a 4-inch modified version was installed.
+
+[REG-005] UNBUNDLING (FRAGMENTATION)
+Rule: Submitting multiple bills for components of a service that legally must be billed as a single comprehensive code.
